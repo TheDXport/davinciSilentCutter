@@ -1,4 +1,4 @@
-# silence_cutter
+Davinci Resolve Silence Cutter
 
 Inspired by a tool that I saw on Instagram, I wanted to recreate a tool that scans clips on a DaVinci Resolve timeline track, detects silent regions in
 the audio using ffmpeg's `silencedetect` filter and splits each clip at those detected points
